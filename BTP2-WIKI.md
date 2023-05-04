@@ -5,9 +5,9 @@ This wiki provides information about BTP2 TestNet.
 * Indicates the operating status of the relay
 > ( 🟢 : Working , 🔴 : NOT Working )
 
-### ICON <-> BSC TestNet : 🔴
+### ICON <-> BSC TestNet : 🟢
 > **Note**  
-> BSC Luban upgrade
+> Trustless
 
 ### ICON <-> ETH2 TestNet : 🟢
 > **Note**  
