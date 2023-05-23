@@ -7,9 +7,12 @@ This wiki provides information about BTP2 TestNet.
 
 ### ICON <-> BSC TestNet : 🟢
 > **Note**  
-> Trustless
+> Bridge Mode
 
 ### ICON <-> ETH2 TestNet : 🟢
 > **Note**  
-> Bridge Mode
+> Trustless
 
+### ICON <-> Havah TestNet : 🟢
+> **Note**  
+> Trustless
