@@ -25,6 +25,7 @@ We assume the following exchange rate for this BTP Test Net.
 | ICON(Berlin) | ICX | 0.26 |
 | BSC(Test) | BNB | 322.00 |
 | HAVAH(BTP Test) | HVH | 0.26 |
+> Price table could be made from the prices in markets
 
 And calculated fee for a message for each connection is following
 (We assume that 100 messages are delivered in a day)
@@ -37,10 +38,11 @@ And calculated fee for a message for each connection is following
 | ICON -> BSC(IB) | 2.276340 | 1210818997872340 | 
 | HAVAH -> ICON(HI) | 0.005054 | 2688242686170 |
 | ICON -> HAVAH(IH) | 0.005054 | 2688242686170 |
+> Fee for deliveries is calculated with the price and amount of spent fees in the networks.
+  So, it depends on the fee and the price of the coin.
+  And the fee depends on used gas and gas price.
 
-And we will fill the fee table with the calculated values
-
-> Example for (ETH2 fee table)
+The example ETH fee table with the calculated values
 
 | Destination | List of Fee | Calculated |
 |:--|:--|:--|
