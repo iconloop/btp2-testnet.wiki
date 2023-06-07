@@ -50,4 +50,4 @@ The example ETH fee table with the calculated values
 | BSC | [ EI, IB, BI, IE ] | [ 30140466117021, 1210818997872340, 5621579869681, 706937800000000 ] |
 | HAVAH | [ EI, IH, HI, IE ] | [ 30140466117021, 2688242686170, 2688242686170, 706937800000000 ] |
 
-With this fee table, Fee for a one-way message to BSC is `30140466117021` + `1210818997872340` ⇒ 1240959.463989361 Gwei(ETH).
+With this fee table, Fee for a one-way message to BSC from ETH is `30140466117021` + `1210818997872340` ⇒ `1240959463989361` wei(ETH).
