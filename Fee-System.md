@@ -29,25 +29,21 @@ We assume the following exchange rate for this BTP Test Net.
 And calculated fee for a message for each connection is following
 (We assume that 100 messages are delivered in a day)
 
-| Connection | Fee in USD |
-|:---|:---|
-| ICON -> ETH2(IE) | 1.329043 |
-| ETH2 -> ICON(EI) | 0.056664 |
-| BSC -> ICON(BI) | 0.010569 |
-| ICON -> BSC(IB) | 2.276340 |
-| HAVAH -> ICON(HI) | 0.005054 |
-| ICON -> HAVAH(IH) | 0.005054 |
+| Connection | Fee in USD | Fee in ETH(wei) |
+|:---|:---|---:|
+| ICON -> ETH2(IE) | 1.329043 | 706937800000000 |
+| ETH2 -> ICON(EI) | 0.056664 | 30140466117021 |
+| BSC -> ICON(BI) | 0.010569 | 5621579869681 |
+| ICON -> BSC(IB) | 2.276340 | 1210818997872340 | 
+| HAVAH -> ICON(HI) | 0.005054 | 2688242686170 |
+| ICON -> HAVAH(IH) | 0.005054 | 2688242686170 |
 
 And we will fill the fee table with the calculated values
 
-| Network | Destination | Fee Table |
+> Example for (ETH2 fee table)
+
+| Destination | List of Fee | Calculated |
 |:--|:--|:--|
-| ICON | ETH2 | [ IE, EI ] |
-| | BSC | [ IB, BI ] |
-| | HAVAH | [ IH, HI ] |
-| ETH2 | ICON | [ EI, IE ] |
-| | BSC | [ EI, IB, BI, IE ] |
-| | HAVAH | [ EI, IH, HI, IE ] |
-| BSC | ICON | [ BI, IB ] |
-| | ETH2 | [ BI, IE, EI, IB ] |
-| | HAVAH | [ BI, IH, HI, IB ] |
+| ICON | [ EI, IE ] | [ 30140466117021, 706937800000000 ] |
+| BSC | [ EI, IB, BI, IE ] | [ 30140466117021, 1210818997872340, 5621579869681, 706937800000000 ] |
+| HAVAH | [ EI, IH, HI, IE ] | [ 30140466117021, 2688242686170, 2688242686170, 706937800000000 ] |
