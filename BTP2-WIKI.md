@@ -9,7 +9,7 @@ This wiki provides information about BTP2 TestNet.
 > **Note**  
 > Bridge Mode
 
-### ICON <-> ETH2 TestNet : 🟢
+### ICON <-> ETH2 TestNet : 🔴
 > **Note**  
 > Trustless
 
