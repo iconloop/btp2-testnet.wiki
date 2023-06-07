@@ -65,4 +65,4 @@ Even if you set a system fee limit as high enough to pay BTP Fee ( setting a hig
 So, if you see "Not Enough Fee" in the user exception(revert), you should set the proper transfer amount according to the value from `getFee()` method.
 
 `getFee()` returns the amount of the fee for delivering a one-way or two-way message in its own local coin unit.
-So, if it returns `1240959463989361` in the Ethereum environment, then it means that `0.001240959463989361` ETH.
+So, if it returns `1240959463989361` in the Ethereum environment, then it means `0.001240959463989361 ETH`.
