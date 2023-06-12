@@ -17,7 +17,7 @@ The same thing happens on routed messages.
 
 # Fee Calculation in TestNet
 
-We assume the following exchange rate for this BTP Test Net.
+We are using the following exchange rate for this BTP Test Net.
 
 | Network | COIN | Price(USD) |
 |:---|:---|:---|
@@ -25,7 +25,8 @@ We assume the following exchange rate for this BTP Test Net.
 | ICON(Berlin) | ICX | 0.26 |
 | BSC(Test) | BNB | 322.00 |
 | HAVAH(BTP Test) | HVH | 0.26 |
-> Price table could be made from the prices in markets
+> We referred actual price table of the market, but some of them were adjusted
+  for easy usage.
 
 And calculated fee for a message for each connection is following
 (We assume that 100 messages are delivered in a day)
@@ -38,9 +39,8 @@ And calculated fee for a message for each connection is following
 | ICON -> BSC(IB) | 2.276340 | 1210818997872340 | 
 | HAVAH -> ICON(HI) | 0.005054 | 2688242686170 |
 | ICON -> HAVAH(IH) | 0.005054 | 2688242686170 |
-> Fee for deliveries is calculated with the price and amount of spent fees in the networks.
-  So, it depends on the fee and the price of the coin.
-  And the fee depends on used gas and gas price.
+> Fee for deliveries is calculated with the price and amount of transaction fees by the relays.
+  The estimation logic could be changed at any time.
 
 The example ETH fee table with the calculated values
 
@@ -55,14 +55,14 @@ A similar algorithm can be applied for each chain.
 
 # Apply Fee
 
-When we send a transaction, we also set the amount of the fee to be paid for executing the transaction. But BTP Fee is not collected through a normal fee aggregation system because it's not a part of the system framework, but a part of DApp.
+When we send a transaction, we also set the amount of the fee to be paid for executing the transaction. But BTP Fee is not collected through a standard fee aggregation system because it's not a part of the system framework, but a part of DApp.
 So it doesn't follow the rule of the normal transaction fee system.
 
-Instead of it, it uses `getFee()` API to get an amount of fee to be paid while it sends a message.
+It uses `getFee()` API to get an amount of fee to be paid while it sends a message.
 While it sends a message, it should provide the fee as `value` (transferring coin) along with a fee for executing the transaction.
-Even if you set a system fee limit as high enough to pay BTP Fee ( setting a high gas_limit or step_limit ), it can't be collected by XCall.
+Even if you set a system fee limit high enough to pay BTP Fee ( setting a high gas_limit or step_limit ), it can't collect them.
 
 So, if you see "Not Enough Fee" in the user exception(revert), you should set the proper transfer amount according to the value from `getFee()` method.
 
 `getFee()` returns the amount of the fee for delivering a one-way or two-way message in its own local coin unit.
-So, if it returns `1240959463989361` in the Ethereum environment, then it means `0.001240959463989361 ETH`.
+So, if it returns `1240959463989361` in the Ethereum environment, it means `0.001240959463989361 ETH`.
