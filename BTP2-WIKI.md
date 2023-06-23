@@ -5,7 +5,7 @@ This wiki provides information about BTP2 TestNet.
 * Indicates the operating status of the relay
 > ( 🟢 : Working , 🔴 : NOT Working )
 
-### ICON <-> BSC TestNet : 🟢
+### ICON <-> BSC TestNet : 🔴
 > **Note**  
 > BSC -> ICON Bridge Mode, 
 > ICON -> BSC Trustless Mode
