@@ -14,6 +14,6 @@ This wiki provides information about BTP2 TestNet.
 > **Note**  
 > ICON <-> ETH2 Trustless Mode
 
-### ICON <-> Havah TestNet : 🔴
+### ICON <-> Havah TestNet : 🟢
 > **Note**  
 >  ICON <-> Havah Trustless Mode
