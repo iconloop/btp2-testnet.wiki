@@ -10,10 +10,10 @@ This wiki provides information about BTP2 TestNet.
 > BSC -> ICON Bridge Mode, 
 > ICON -> BSC Trustless Mode
 
-### ICON <-> ETH2 TestNet : 🟢
+### ICON <-> ETH2 TestNet : 🔴
 > **Note**  
 > ICON <-> ETH2 Trustless Mode
 
-### ICON <-> Havah TestNet : 🟢
+### ICON <-> Havah TestNet : 🔴
 > **Note**  
 >  ICON <-> Havah Trustless Mode
